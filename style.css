@@ -1,0 +1,95 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#d20f8189;
+}
+
+/* MAIN CARD */
+.container{
+    width:320px;
+    margin:40px auto;
+    background:rgba(27, 0, 205, 0.482);
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* PROFILE IMAGE */
+.container img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #00ddff;
+    margin-top:10px;
+}
+
+/* TEXT */
+h1{
+    font-size:18px;
+    color:hsl(0, 0%, 100%);
+    margin:10px 0 5px;
+}
+
+.title{
+    font-size:14px;
+    color:rgb(255, 249, 249);
+    margin-bottom:10px;
+}
+
+h2{
+    font-size:14px;
+    color:#180c2ad2;
+    margin-top:15px;
+}
+
+p{
+    font-size:12px;
+    color:#ffffff;
+    line-height:1.5;
+}
+
+/* SKILLS (SPAN STYLE) */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:8px;
+    margin-top:10px;
+}
+
+.skills span{
+    background:#1e3a8a;
+    color:rgb(241, 214, 214);
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+/* CONTACT ICONS */
+.contact{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin-top:15px;
+}
+
+.contact a{
+    width:40px;
+    height:40px;
+    background:#1e3a8a;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    transform:scale(1.1);
+    background:#0f2557;
+}
